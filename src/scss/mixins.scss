@@ -1,0 +1,95 @@
+@mixin title {
+  & {
+    font-family: Mulish, sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    vertical-align: middle;
+  }
+}
+
+@mixin subtitle {
+  & {
+    font-family: Mulish, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    font-style: normal;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0px;
+  }
+}
+
+@mixin body-s {
+  & {
+    font-family: Mulish,  sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0;
+  }
+}
+
+@mixin h4 {
+  & {
+    font-family: Mulish,  sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+
+  }
+}
+
+@mixin body-m {
+  & {
+    font-family: Mulish,  sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+  }
+}
+
+@mixin link {
+  & {
+    font-family: Mulish,  sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0;
+    vertical-align: middle;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0%;
+    text-decoration-thickness: 0;
+    text-decoration-skip-ink: auto;
+  }
+}
+
+@mixin caption {
+  & {
+    font-family: Inter, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-align: center;
+    vertical-align: middle;
+  }
+}
+
+
+
+
+

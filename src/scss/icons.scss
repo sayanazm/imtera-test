@@ -1,0 +1,14 @@
+.icon-loader {
+  display: inline-block;
+  mask: url("@/assets/icons/loader.svg") 0 / cover no-repeat;
+}
+
+.icon-repair {
+  display: inline-block;
+  mask: url("@/assets/icons/icon-repair.svg") 0 / cover no-repeat;
+}
+
+.icon-exit {
+  display: inline-block;
+  mask: url("@/assets/icons/icon-exit.svg") 0 / cover no-repeat;
+}
