@@ -25,6 +25,7 @@ const inputLink = ref("");
     <input v-model="inputLink" type="url" placeholder="Введите ссылку" />
 
     <button type="submit">Сохранить</button>
+    <span>123</span>
   </div>
 </template>
 
